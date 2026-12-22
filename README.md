@@ -1,10 +1,10 @@
-# Hi there, I'm Kristina! <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" width="44" alt="Waving cat">
+# Hi there, I'm Kristina! ฅ^•ﻌ•^ฅ
 
 > 4th-year student  
-> **University:** [BSUIR](https://www.bsuir.by/)  
+> **University:** BSUIR  
 > **Faculty:** Computer Systems and Networks  
 > **Specialization:** Software Engineering  
-> **Java Developer** <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="32" alt="Typing cat">
+> **Java Developer** 
 
 <p align="left">
   <a href="https://github.com/kmshkredova">
@@ -17,7 +17,7 @@
 
 ---
 
-## <img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" width="100" alt="Cat"> Tech Stack
+## Tech Stack
 
 | Category | Stack |
 | :--- | :--- |
@@ -27,7 +27,7 @@
 | **Tools & DevOps** | ![Git](https://img.shields.io/badge/Git-581c87?style=flat-square&logo=git&logoColor=f3e8ff) ![Docker](https://img.shields.io/badge/Docker-6b21a8?style=flat-square&logo=docker&logoColor=f3e8ff) ![Linux](https://img.shields.io/badge/Linux-7e22ce?style=flat-square&logo=linux&logoColor=f3e8ff) ![Maven](https://img.shields.io/badge/Maven-9333ea?style=flat-square&logo=apachemaven&logoColor=f3e8ff) |
 
 <details>
-  <summary><b>Also experienced with</b></summary>
+  <summary><b> Also experienced with </b></summary>
   <br>
 
   - **Enterprise / Legacy:** Delphi, 1C Enterprise
@@ -37,7 +37,5 @@
 ---
 
 <p align="center">
-  <img src="https://media.giphy.com/media/GeimqsH0TLDt4tScGw/giphy.gif" width="180" alt="Purr-fect cat">
-  <br>
-  <sub><b>Thanks for stopping by — have a purr-fect day!</b></sub>
+  <sub><b> Thanks for stopping by — have a purr-fect day! </b></sub>
 </p>
